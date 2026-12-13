@@ -1,0 +1,6 @@
+services:
+  livekit:
+    image: livekit/livekit-server:latest
+    command: --dev --bind 0.0.0.0 --node-ip 100.X.Y.Z
+    network_mode: host
+    restart: unless-stopped
